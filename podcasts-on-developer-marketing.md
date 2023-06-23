@@ -14,8 +14,8 @@ And also:
 - [devtools.fm](https://t.co/FVpVAUv7TR);
 - [console.dev/podcast](https://t.co/JdOhIROwJ7);
 
-If you enjoy this list, [please do share](https://twitter.com/fmerian/status/1663484904171278337?s=20)!
+If you enjoy this list, [please do share](https://mktto.dev/podcasts)!
 
 We're a small crew of passionate marketing folks working in dev tools like Algolia, PostHog, Supabase...
 
-[Want to join the fun?](https://dub.sh/dev-mkt)
+[Want to join the fun?](https://marketingto.dev/)
