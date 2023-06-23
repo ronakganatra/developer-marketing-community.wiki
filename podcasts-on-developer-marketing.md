@@ -5,8 +5,8 @@ Here are [Jack Bridger](https://twitter.com/jacksbridger)'s ([@scalingdevtools](
 - [anchor.fm/ossstartuppodcast](https://t.co/Q7PAStSIfb);
 - [shomik.substack.com/podcast](https://t.co/AoQICLGaoH);
 - [devmarketing.transistor.fm](https://t.co/qXSX2Lvxx3);
-- [crowd.dev/blog/developer-led](https://t.co/Okcf8uY2fM);
-- [devrelx.com/podcast](https://t.co/utW1gRl1tX);
+- [crowd.dev/blog/developer-led](https://t.co/Okcf8uY2fM); // this episode: [How is marketing to developers different? with Natwar Maheshwari (Algolia)](https://www.crowd.dev/post/how-is-marketing-to-developers-different-with-natwar-maheshwari-algolia)
+- [devrelx.com/podcast](https://t.co/utW1gRl1tX); // this episode: [Between the developers and the business with Vera Tiago (OutSystems)](https://www.devrelx.com/podcast/episode/3e73a3f2/between-the-developers-and-the-business-with-vera-tiago)
 
 And also:
 
