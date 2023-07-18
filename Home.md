@@ -8,4 +8,4 @@ We're all about sharing, asking, and supporting one another to level up our dev 
 
 Here are the best resources and threads from the community.
 
-[Follow us on Twitter ↗︎](https://marketingto.dev/twitter) and [join the fun ↗︎](https://marketingto.dev/)
+[Follow us on Twitter ↗︎](https://mktto.dev/twitter) and [join the fun ↗︎](https://mktto.dev/)
