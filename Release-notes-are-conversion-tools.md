@@ -10,7 +10,7 @@ Linear’s CEO Karri Saarinen wrote an insightful [blog post](https://linear.app
 
 Linear started writing changelogs to share the latest product changes with its early adopters and communicate how rapidly the team is adding new features and fixing bugs. And shipping fast, while valuing quality and craft, is appealing to many developers. As stated: “Actions speak louder than words."
 
-## writing release notes that convert
+## writing notes that convert
 
 My key takeaways from the read:
 
@@ -22,15 +22,13 @@ My key takeaways from the read:
 
 So, write changelogs.
 
-## further inspiration
+## final thoughts
 
 Beyond the [Linear](https://linear.app/changelog) example, if you’re looking for great release notes for inspiration, below are two more examples from my [swipe file](https://dub.sh/swipe-this):
 
 - [Raycast](https://www.raycast.com/changelog) — product-oriented, including three categories (new, improvements, fixes) and one bullet point per item. It’s simple and straight to the point.
 
 - [Liveblocks](https://liveblocks.io/blog/whats-new-in-v0-19) — releases notes that live in the blog section and highlight contributors from the community.
-
-## over to you
 
 Thanks for reading! Hope you find it helpful.
 
