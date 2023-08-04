@@ -1,1 +1,1 @@
-[Follow us on X ↗︎](https://mktto.dev/x) and [join the fun ↗︎](https://mktto.dev/)
+[Follow us on X ↗︎](https://mktto.dev/x) and [join the Slack community ↗︎](https://mktto.dev/)
